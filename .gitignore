@@ -5,3 +5,5 @@ _pycache_/
 .vscode/
 .streamlit/
 *.pkl
+
+.vercel
