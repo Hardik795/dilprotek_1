@@ -1,0 +1,8 @@
+streamlit
+requests
+python-dotnev
+pandas 
+openpyxl
+pyPDF2
+requests
+
